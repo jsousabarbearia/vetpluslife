@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vet Plus Life - Oficial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --vet-green: #008080; /* Verde Marinho */
+            --vet-pink: #FF007F;  /* Rosa Choque */
+            --vet-orange: #F28C38;
+            --vet-blue: #2E7BBF;
+        }
+
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #f8fafc;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        .logo-vet { color: var(--vet-green); font-weight: 700; }
+        .logo-plus-life { color: var(--vet-pink); font-weight: 700; }
+
+        .hero-gradient {
+            background: linear-gradient(180deg, var(--vet-blue) 0%, #1e5a8e 100%);
+        }
+
+        .hero-card {
+            background-color: var(--vet-orange);
+            border-radius: 40px;
+            position: relative;
+        }
+
+        .pet-sticker {
+            filter: drop-shadow(0 0 10px rgba(0,0,0,0.1));
+            border: 8px solid white;
+            border-radius: 50%;
+            background-color: #fdf2e9;
+        }
+
+        .badge-star {
+            background-color: #FFD600;
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+            width: 110px;
+            height: 110px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform: rotate(15deg);
+        }
+
+        .service-container {
+            background-color: white;
+            border-radius: 30px;
+            padding: 20px;
+            border: 4px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .font-impact {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+        }
+
+        .info-bar {
+            background-color: #f1f5f9;
+            border-left: 4px solid var(--vet-pink);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegação Superior -->
+    <nav class="bg-white py-4 px-6 md:px-12 flex justify-between items-center sticky top-0 z-50 shadow-sm">
+        <div class="flex items-center gap-2 text-2xl tracking-tighter">
+            <i data-lucide="paw-print" class="text-blue-500 fill-blue-500 w-8 h-8"></i>
+            <span class="logo-vet">VET</span><span class="logo-plus-life">PLUS LIFE</span>
+        </div>
+        
+        <div class="hidden md:flex items-center gap-8 font-semibold text-zinc-600">
+            <a href="#servicos" class="hover:text-blue-500 transition">#Serviços</a>
+            <a href="https://wa.me/5585991482552" target="_blank" class="bg-[#F28C38] text-white px-6 py-2 rounded-xl hover:scale-105 transition shadow-md">
+                Falar Conosco
+            </a>
+        </div>
+    </nav>
+
+    <!-- Secção Hero -->
+    <main class="hero-gradient pt-10 pb-20 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="hero-card p-8 md:p-16 flex flex-col md:flex-row items-center gap-10">
+                <div class="flex-1 text-white text-center md:text-left">
+                    <h1 class="text-4xl md:text-5xl font-impact leading-tight mb-6 uppercase">
+                        Seu pet em boas mãos na <span class="logo-vet">VET</span><span class="logo-plus-life">PLUS LIFE</span>!
+                    </h1>
+                    <p class="text-lg md:text-xl font-medium mb-10 opacity-90">
+                        O carinho que o seu melhor amigo merece com a qualidade que você procura.
+                    </p>
+                    <a href="https://wa.me/5585991482552" target="_blank" class="bg-white text-blue-600 px-8 py-4 rounded-2xl font-bold text-lg shadow-xl hover:scale-105 transition inline-block">
+                        Falar no WhatsApp
+                    </a>
+                </div>
+
+                <div class="flex-1 relative">
+                    <div class="w-64 h-64 md:w-80 md:h-80 mx-auto pet-sticker overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=800" alt="Cachorrinho" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-5 -right-5 badge-star shadow-xl">
+                        <p class="font-impact text-blue-800 text-center text-[10px] leading-none">CUIDADO<br>TOTAL!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Secção de Serviços -->
+    <section id="servicos" class="py-20 px-4 bg-[#2E7BBF]">
+        <div class="max-w-6xl mx-auto text-white">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl font-impact uppercase">Serviços Disponíveis</h2>
+                    <p class="opacity-80 font-medium">Excelência em estética e saúde animal.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="service-container text-zinc-800">
+                    <h3 class="font-impact text-xl text-[#F28C38] mb-2">BANHO E TOSA</h3>
+                    <p class="text-sm opacity-70 mb-4">Higiene completa com produtos de primeira linha para todas as raças.</p>
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=400" class="rounded-xl h-40 w-full object-cover" alt="Banho">
+                </div>
+                <div class="service-container text-zinc-800">
+                    <h3 class="font-impact text-xl text-emerald-600 mb-2">VACINAS</h3>
+                    <p class="text-sm opacity-70 mb-4">Protocolo vacinal completo e consultas preventivas com veterinários.</p>
+                    <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&q=80&w=400" class="rounded-xl h-40 w-full object-cover" alt="Vacina">
+                </div>
+                <div class="service-container text-zinc-800">
+                    <h3 class="font-impact text-xl text-pink-500 mb-2">PRODUTOS</h3>
+                    <p class="text-sm opacity-70 mb-4">Rações premium, petiscos saudáveis e acessórios exclusivos.</p>
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&q=80&w=400" class="rounded-xl h-40 w-full object-cover" alt="Produtos">
+                </div>
+            </div>
+
+            <!-- Informação Adicional: Ordem de Chegada -->
+            <div class="mt-12 info-bar p-6 rounded-2xl max-w-2xl mx-auto text-zinc-800 shadow-lg">
+                <div class="flex items-center gap-4">
+                    <i data-lucide="info" class="text-pink-500 w-8 h-8"></i>
+                    <div>
+                        <p class="font-bold uppercase text-xs tracking-wider text-zinc-500">Aviso importante</p>
+                        <p class="font-medium text-lg italic">Serviços de <span class="text-pink-500 font-black">Banho e Tosa</span> funcionam por ordem de chegada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-zinc-900 py-16 px-6 text-white border-t-8 border-pink-500">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-12">
+                
+                <!-- Info Loja -->
+                <div class="text-center md:text-left flex-1">
+                    <div class="text-3xl tracking-tighter mb-4">
+                        <span class="logo-vet">VET</span><span class="logo-plus-life">PLUS LIFE</span>
+                    </div>
+                    <p class="text-zinc-400 max-w-sm mb-8">O melhor centro estético e veterinário para o seu amigo fiel em Fortaleza.</p>
+                    
+                    <!-- Link de Localização -->
+                    <a href="https://www.google.com/maps/search/?api=1&query=Vet+Plus+Life+Messejana+Fortaleza" target="_blank" class="group inline-flex flex-col items-center md:items-start gap-2 hover:opacity-80 transition">
+                        <div class="flex items-center gap-3">
+                            <div class="p-2 bg-pink-500 rounded-lg group-hover:bg-pink-400">
+                                <i data-lucide="map-pin" class="text-white w-5 h-5"></i>
+                            </div>
+                            <span class="text-sm font-bold uppercase tracking-wider border-b-2 border-pink-500/30">Messejana, Fortaleza - CE</span>
+                        </div>
+                        <p class="text-xs text-zinc-500 font-bold ml-12 italic">Clique para abrir o GPS 📍</p>
+                    </a>
+                </div>
+
+                <!-- Botões de Ação -->
+                <div class="flex flex-col gap-4 w-full md:w-auto text-center md:text-left">
+                    <h4 class="font-impact uppercase text-sm tracking-widest text-zinc-500">Canais de Atendimento:</h4>
+                    
+                    <a href="https://www.instagram.com/vetpluslife/" target="_blank" class="flex items-center justify-center gap-3 bg-gradient-to-r from-purple-600 to-pink-500 px-8 py-4 rounded-2xl font-bold hover:scale-105 transition shadow-lg">
+                        <i data-lucide="instagram" class="w-6 h-6"></i>
+                        Instagram Oficial
+                    </a>
+
+                    <a href="https://wa.me/5585991482552" target="_blank" class="flex items-center justify-center gap-3 bg-[#25D366] px-8 py-4 rounded-2xl font-bold hover:scale-105 transition shadow-lg">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        Chamar no WhatsApp
+                    </a>
+                </div>
+
+            </div>
+            
+            <div class="mt-16 pt-8 border-t border-zinc-800 text-center text-zinc-600 text-[10px] font-bold uppercase tracking-widest">
+                © 2024 Vet Plus Life - Cuidado com Amor e Técnica
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
